@@ -1,0 +1,14 @@
+{
+  "name": "genai-media-lab",
+  "private": true,
+  "version": "0.1.0",
+  "workspaces": [
+    "apps/remotion"
+  ],
+  "scripts": {
+    "video:studio": "npm --workspace apps/remotion run studio",
+    "video:render:sample": "npm --workspace apps/remotion run render:sample",
+    "video:props": "python -m genai_lab.cli manifest from-script examples/scripts/english_lesson.yaml --out assets/generated/manifests/english_lesson.json",
+    "video:typecheck": "npm --workspace apps/remotion run typecheck"
+  }
+}

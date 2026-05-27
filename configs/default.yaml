@@ -1,0 +1,19 @@
+project:
+  name: genai-media-lab
+  fps: 30
+  width: 1920
+  height: 1080
+
+audio:
+  default_engine: kokoro
+  fallback_engine: mock
+  sample_rate: 24000
+
+video:
+  default_engine: remotion
+  default_composition: StoryVideo
+
+comfyui:
+  base_url: http://127.0.0.1:8188
+  sadtalker_workflow: configs/comfyui/sadtalker.workflow.json
+

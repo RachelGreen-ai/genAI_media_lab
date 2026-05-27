@@ -1,0 +1,10 @@
+project_type: english_learning_video
+audience: toddler
+goal: Practice one English word with repetition, a simple sentence, and familiar visuals.
+inputs:
+  child_video: assets/input/private/child-reference.mov
+  reference_voice: assets/input/private/parent-reference.wav
+outputs:
+  lesson_audio: assets/generated/audio/lesson.wav
+  lesson_video: assets/generated/video/lesson.mp4
+

@@ -1,0 +1,7 @@
+{
+  "_meta": {
+    "name": "SadTalker placeholder workflow",
+    "status": "replace-with-exported-comfyui-workflow",
+    "notes": "Export a working SadTalker workflow from your local ComfyUI graph and replace this file. The Python adapter has a stable place to load it once node ids are known."
+  }
+}

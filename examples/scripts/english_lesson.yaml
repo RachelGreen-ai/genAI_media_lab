@@ -1,0 +1,25 @@
+title: English Practice - Apple
+composition: StoryVideo
+output_path: assets/generated/video/english_lesson.mp4
+voices:
+  default:
+    engine: kokoro
+    language: en-us
+    speaker: af_heart
+lines:
+  - id: intro
+    text: "Hi! Today we are learning the word apple."
+    voice: default
+    visual: "A bright red apple on a table."
+    duration_seconds: 3.5
+  - id: repeat
+    text: "Apple. Can you say apple?"
+    voice: default
+    visual: "The word apple appears beside the fruit."
+    duration_seconds: 3.0
+  - id: sentence
+    text: "I eat an apple. Great job!"
+    voice: default
+    visual: "A simple sentence appears with a cheerful check mark."
+    duration_seconds: 3.5
+
